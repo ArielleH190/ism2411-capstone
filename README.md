@@ -6,4 +6,5 @@
 Debugger (helped with syntax lookup and debugging standard pandas/matplotlib functions)
 
 ## How to run it
-python capstone_arielleholder.py
+```bash
+   python capstone_arielleholder.py
